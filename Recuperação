@@ -1,0 +1,104 @@
+'''
+NomeProg.. : T07P15_MOperMat-Marelisa.py
+Descrição.: 15) Cálculo das Operações Matemáticas (07 Opções)
+Autor.....: Marelisa
+'''
+
+# --------------------------------------------------
+# Bibliotecas
+# --------------------------------------------------
+import os
+import math
+
+# --------------------------------------------------
+# Menu principal
+# --------------------------------------------------
+op = -1
+
+while (op != 0):
+
+    # Limpa a tela
+    os.system("CLS")
+
+    # Título
+    print("CÁLCULO DAS OPERAÇÕES MATEMÁTICAS\n")
+
+    # Opções do menu
+    print("1 - Adição")
+    print("2 - Subtração")
+    print("3 - Multiplicação")
+    print("4 - Divisão")
+    print("5 - Potência")
+    print("6 - Raiz Quadrada")
+    print("7 - Média Aritmética")
+    print("0 - Sair\n")
+
+    # Entrada da opção
+    op = int(input("Opção: "))
+
+    # --------------------------------------------------
+    # OPÇÃO 1 - ADIÇÃO
+    # --------------------------------------------------
+    if (op == 1):
+        cont = 'S'
+        while (cont.upper() == 'S'):
+            os.system("CLS")
+
+            print("ADIÇÃO\n")
+
+            # Entrada
+            a = float(input("Digite o primeiro número: "))
+            b = float(input("Digite o segundo número: "))
+
+            # Processamento
+            r = a + b
+
+            # Saída
+            print("\nResultado:", r)
+
+            cont = input("\nContinua (S/N)? ")
+
+    # --------------------------------------------------
+    # OPÇÃO 2 - SUBTRAÇÃO
+    # --------------------------------------------------
+    if (op == 2):
+        cont = 'S'
+        while (cont.upper() == 'S'):
+            os.system("CLS")
+
+            print("SUBTRAÇÃO\n")
+
+            a = float(input("Digite o primeiro número: "))
+            b = float(input("Digite o segundo número: "))
+
+            r = a - b
+
+            print("\nResultado:", r)
+
+            cont = input("\nContinua (S/N)? ")
+
+    # --------------------------------------------------
+    # OPÇÃO 3 - MULTIPLICAÇÃO
+    # --------------------------------------------------
+    if (op == 3):
+        cont = 'S'
+        while (cont.upper() == 'S'):
+            os.system("CLS")
+
+            print("MULTIPLICAÇÃO\n")
+
+            a = float(input("Digite o primeiro número: "))
+            b = float(input("Digite o segundo número: "))
+
+            r = a * b
+
+            print("\nResultado:", r)
+
+            cont = input("\nContinua (S/N)? ")
+
+    # --------------------------------------------------
+    # OPÇÃO 4 - DIVISÃO
+    # --------------------------------------------------
+    if (op == 4):
+        cont = 'S'
+        whil 
